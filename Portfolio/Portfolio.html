@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhoomish - Portfolio</title>
+    <link rel="stylesheet" href="web.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo"><img src="logo.jpg" alt="Logo"></a>
+        <ul>
+            <li class="fade"><a href="#sec">Home</a></li>
+            <li class="Left"><a href="#sec2" style="transition: 1.7s;">About</a></li>
+            <li class="Right"><a href="#sec3">Education</a></li>
+            <li class="Up"><a href="#sec4">Contact</a></li>
+        </ul>
+    </header>
+
+    <section id="sec" class="sec">
+        <div class="content">
+            <h3>Hi, I'm</h3>
+            <h1>Bhoomish</h1>
+            <h3 class="text-animation">I am a <span></span></h3><br>
+            <p>I'm a passionate and dedicated software developer with a strong foundation in
+                computer science and a
+                knack for turning ideas into reality through code. Currently pursuing a degree in
+                Computer Science,
+                I thrive on solving complex problems and creating innovative solutions that make a
+                positive impact. My journey as a developer is fueled by curiosity, creativity, and a
+                relentless pursuit
+                of excellence.</p>
+            <br> <br>
+            <div class="boxi">
+                <a href="https://www.facebook.com/" target="_blank"><i class='bx bxl-facebook-square'></i></a>
+                <a href="https://instagram.com/" target="_blank"><i class='bx bxl-instagram'></i></a>
+                <a href="https://web.whatsapp.com/" target="_blank"><i class='bx bxl-whatsapp'></i></a>
+                <a href="https://www.linkedin.com/" target="_blank"><i class='bx bxl-linkedin-square'></i></a>
+            </div>
+            <br><br>
+            <button class="button">Hire Me</button>
+            <a href="#sec4"><button class="contactbtn">Contact Me</button></a>
+        </div>
+        <div class="profile">
+            <img src="manoj.jpg" alt="Profile Picture">
+        </div>
+    </section>
+
+    <section class="sec2" id="sec2">
+        <div class="about-img">
+            <img src="detail.jpg" alt="About Image">
+        </div>
+
+        <div class="about-content">
+            <h2>
+                About <span>Me</span>
+            </h2>
+            <h3>I'm a <span>Web Developer</span></h3>
+            <p>I'm a passionate and detail-oriented web developer with a keen eye for design and a
+                strong foundation in
+                front-end and back-end development. Leveraging my expertise in HTML, CSS,
+                JavaScript, and various
+                frameworks, I specialize in crafting engaging and responsive web experiences that
+                delight users and
+                drive results.</p>
+
+            <button>Read More</button>
+        </div>
+
+    </section>
+
+
+    <section id="sec3" class="sec3">
+        <h2>My <span>Qualification</span></h2><br>
+        <div class="container">
+            <div class="box">
+                <i class='bx bxs-school'></i>
+                <h3>School</h3>
+                <p>I studied in Trinity International School in Namakkal upto 7th
+                    and in Narayana EM High School in Nellore for 3 years.
+                    In 10th, I scored 594/600 which is 99%.
+                    This is a brief overview of my schooling.
+                </p>
+                <button>Read More</button>
+            </div>
+
+            <div class="box">
+                <i class='bx bxs-ghost'></i>
+                <h3>Inter-college</h3>
+                <p>I continued my higher education in Nellore for the
+                    next 2 years. In 11th, I scored 429/470 and in 12th I scored 441/470.
+                    I also scored 71.67 percentile in JEE.
+                </p>
+                <button>Read More</button>
+            </div>
+
+            <div class="box">
+                <i class='bx bx-buildings'></i>
+                <h3>University</h3>
+                <p>In 2023, I joined Amrita Vishwa Vidyapeetham, Chennai campus.
+                    I am currently pursuing my degree and will graduate in 2027.
+                </p>
+                <button>Read More</button>
+            </div>
+        </div>
+    </section>
+    <section id="sec4" class="sec4">
+        <h2>Contact <span>Me</span></h2>
+        <form id="contactForm">
+            <div class="input">
+                <input type="text" placeholder="Enter your name" name="name" required>
+                <input type="number" placeholder="Enter your number" name="number" required>
+                <input type="email" placeholder="Enter your email address" name="email" required>
+
+            </div>
+            <textarea name="message" cols="30" rows="10" id="" placeholder="Enter your message"></textarea>
+            <input type="submit" value="Send Message" class="button">
+        </form>
+    </section>
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2024 Bhoomish Saravanakumar | All Rights Reserved</p>
+        </div>
+    </footer>
+    <!-- Supabase JS SDK -->
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>

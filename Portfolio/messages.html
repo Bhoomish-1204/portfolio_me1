@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages - Bhoomish Portfolio</title>
+    <link rel="stylesheet" href="web.css">
+    <style>
+        body {
+            background-color: #081b29;
+            color: #ededed;
+            font-family: 'Poppins', sans-serif;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+
+        #messages-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .message-card {
+            background: #112e42;
+            border: 2px solid #00abf0;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px #00abf0;
+        }
+
+        .message-card h3 {
+            color: #00abf0;
+            margin-bottom: 10px;
+        }
+
+        .message-card p {
+            margin: 5px 0;
+        }
+
+        .message-card small {
+            color: #aaa;
+            display: block;
+            margin-top: 10px;
+            text-align: right;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #00abf0;
+            text-decoration: none;
+            font-size: 1.2rem;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Received Messages</h1>
+
+    <div id="messages-container">
+        <p style="text-align: center;">Loading messages...</p>
+    </div>
+
+    <a href="Portfolio.html" class="back-link">Back to Portfolio</a>
+
+    <!-- Supabase JS SDK -->
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
